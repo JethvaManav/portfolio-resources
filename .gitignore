@@ -1,0 +1,22 @@
+# Local/private materials — keep sensitive files outside the repository
+.env
+.env.*
+!.env.example
+private/
+secrets/
+credentials/
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+*.tmp
+*.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+node_modules/
+__pycache__/
+*.zip

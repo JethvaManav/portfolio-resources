@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "strategy_id": "strategy-mxzwud18-y5rq29c",
+  "mode": "paper",
+  "currency": "INR",
+  "pnl_basis": "before-costs",
+  "trade_unit": "closed option positions",
+  "days": [
+    {
+      "date": "2026-12-23",
+      "status": "ended-early",
+      "closed_trades": 5,
+      "wins": 2,
+      "losses": 3,
+      "flat": 0,
+      "pnl": -8082.5,
+      "positive_pnl": 3487.5,
+      "negative_pnl": 11570.0,
+      "estimated_exits": 0,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "OFSS 9750 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-23T10:15:03+05:30",
+          "exit_time": "2026-12-23T10:15:13+05:30",
+          "entry_price": 115.6,
+          "exit_price": 112.55,
+          "quantity": 400,
+          "pnl": -1220.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "RADICO 4300 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-23T10:17:09+05:30",
+          "exit_time": "2026-12-23T10:25:01+05:30",
+          "entry_price": 44.0,
+          "exit_price": 41.0,
+          "quantity": 1050,
+          "pnl": -3150.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "HDFCBANK 850 PE",
+          "side": "BUY",
+          "entry_time": "2026-12-23T10:24:44+05:30",
+          "exit_time": "2026-12-23T10:26:31+05:30",
+          "entry_price": 5.25,
+          "exit_price": 5.5,
+          "quantity": 9100,
+          "pnl": 2275.0,
+          "exit_reason": "TRAIL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "VOLTAS 1160 PE",
+          "side": "BUY",
+          "entry_time": "2026-12-23T10:26:08+05:30",
+          "exit_time": "2026-12-23T10:33:54+05:30",
+          "entry_price": 11.1,
+          "exit_price": 9.5,
+          "quantity": 4500,
+          "pnl": -7200.0,
+          "exit_reason": "TRAIL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "ETERNAL 405 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-23T10:31:41+05:30",
+          "exit_time": "2026-12-23T10:34:07+05:30",
+          "entry_price": 3.45,
+          "exit_price": 3.55,
+          "quantity": 12125,
+          "pnl": 1212.5,
+          "exit_reason": "TRAIL_SL",
+          "estimated_exit": false
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-23T16:03:28+05:30"
+}

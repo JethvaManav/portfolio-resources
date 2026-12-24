@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "strategy_id": "index-trend-following",
+  "mode": "paper",
+  "currency": "INR",
+  "pnl_basis": "after-estimated-costs",
+  "trade_unit": "closed option positions",
+  "days": [
+    {
+      "date": "2026-12-24",
+      "status": "complete",
+      "closed_trades": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "pnl": -2535.0,
+      "positive_pnl": 0,
+      "negative_pnl": 2535.0,
+      "estimated_exits": 0,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "NIFTY 29 DEC 25300 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-24T12:54:03+05:30",
+          "exit_time": "2026-12-24T15:11:24+05:30",
+          "entry_price": 151.4,
+          "exit_price": 112.4,
+          "quantity": 65,
+          "pnl": -2535.0,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-24T16:00:01+05:30"
+}

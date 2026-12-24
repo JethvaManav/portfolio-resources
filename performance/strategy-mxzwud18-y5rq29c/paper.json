@@ -80,7 +80,94 @@
           "estimated_exit": false
         }
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "status": "ended-early",
+      "closed_trades": 6,
+      "wins": 2,
+      "losses": 4,
+      "flat": 0,
+      "pnl": -8158.25,
+      "positive_pnl": 1172.5,
+      "negative_pnl": 9330.75,
+      "estimated_exits": 0,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "GVT&D 4200 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:18:01+05:30",
+          "exit_time": "2026-12-24T09:18:10+05:30",
+          "entry_price": 38.0,
+          "exit_price": 38.35,
+          "quantity": 1250,
+          "pnl": 437.5,
+          "exit_reason": "TRAIL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "ADANIENSOL 1300 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:31:05+05:30",
+          "exit_time": "2026-12-24T09:31:18+05:30",
+          "entry_price": 18.95,
+          "exit_price": 18.3,
+          "quantity": 2025,
+          "pnl": -1316.25,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "LT 4200 PE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:45:44+05:30",
+          "exit_time": "2026-12-24T09:48:16+05:30",
+          "entry_price": 10.1,
+          "exit_price": 10.25,
+          "quantity": 4900,
+          "pnl": 735.0,
+          "exit_reason": "TRAIL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "PGEL 530 PE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:50:59+05:30",
+          "exit_time": "2026-12-24T09:55:24+05:30",
+          "entry_price": 5.5,
+          "exit_price": 5.3,
+          "quantity": 8550,
+          "pnl": -1710.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "PAGEIND 29000 PE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T10:09:01+05:30",
+          "exit_time": "2026-12-24T10:09:48+05:30",
+          "entry_price": 147.3,
+          "exit_price": 137.95,
+          "quantity": 320,
+          "pnl": -2992.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "ABB 7700 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-24T10:15:05+05:30",
+          "exit_time": "2026-12-24T10:15:16+05:30",
+          "entry_price": 37.8,
+          "exit_price": 35.15,
+          "quantity": 1250,
+          "pnl": -3312.5,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-23T16:03:28+05:30"
+  "updated_at": "2026-12-24T16:00:01+05:30"
 }

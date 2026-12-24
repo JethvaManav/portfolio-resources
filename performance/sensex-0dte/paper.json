@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "strategy_id": "sensex-0dte",
+  "mode": "paper",
+  "currency": "INR",
+  "pnl_basis": "after-estimated-costs",
+  "trade_unit": "closed option legs",
+  "days": [
+    {
+      "date": "2026-12-24",
+      "status": "complete",
+      "closed_trades": 13,
+      "wins": 6,
+      "losses": 7,
+      "flat": 0,
+      "pnl": 172.0,
+      "positive_pnl": 2699.0,
+      "negative_pnl": 2527.0,
+      "estimated_exits": 0,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "SENSEX 82300.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T09:15:03+05:30",
+          "exit_time": "2026-12-24T09:46:03+05:30",
+          "entry_price": 36.7,
+          "exit_price": 73.1,
+          "quantity": 20,
+          "pnl": -728.0,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82100.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T09:46:07+05:30",
+          "exit_time": "2026-12-24T10:16:29+05:30",
+          "entry_price": 33.4,
+          "exit_price": 70.7,
+          "quantity": 20,
+          "pnl": -746.0,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 83500.0 CE (short_ce)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T09:15:03+05:30",
+          "exit_time": "2026-12-24T13:26:07+05:30",
+          "entry_price": 32.35,
+          "exit_price": 3.2,
+          "quantity": 20,
+          "pnl": 583.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82700.0 CE (short_ce)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T13:26:11+05:30",
+          "exit_time": "2026-12-24T14:29:19+05:30",
+          "entry_price": 27.45,
+          "exit_price": 2.7,
+          "quantity": 20,
+          "pnl": 495.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 81900.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T10:16:32+05:30",
+          "exit_time": "2026-12-24T14:35:33+05:30",
+          "entry_price": 33.85,
+          "exit_price": 3.35,
+          "quantity": 20,
+          "pnl": 610.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82300.0 CE (short_ce)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T14:29:22+05:30",
+          "exit_time": "2026-12-24T15:02:28+05:30",
+          "entry_price": 28.7,
+          "exit_price": 2.85,
+          "quantity": 20,
+          "pnl": 517.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82200.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T14:35:37+05:30",
+          "exit_time": "2026-12-24T15:11:43+05:30",
+          "entry_price": 45.75,
+          "exit_price": 83.85,
+          "quantity": 20,
+          "pnl": -762.0,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82100.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T15:11:47+05:30",
+          "exit_time": "2026-12-24T15:14:08+05:30",
+          "entry_price": 11.8,
+          "exit_price": 1.15,
+          "quantity": 20,
+          "pnl": 213.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82200.0 CE (short_ce)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T15:02:31+05:30",
+          "exit_time": "2026-12-24T15:24:32+05:30",
+          "entry_price": 15.35,
+          "exit_price": 1.3,
+          "quantity": 20,
+          "pnl": 281.0,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 80700.0 PE (hedge_pe)",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:15:03+05:30",
+          "exit_time": "2026-12-24T15:25:01+05:30",
+          "entry_price": 2.0,
+          "exit_price": 0.15,
+          "quantity": 20,
+          "pnl": -37.0,
+          "exit_reason": "TIME_EXIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 84900.0 CE (hedge_ce)",
+          "side": "BUY",
+          "entry_time": "2026-12-24T09:15:03+05:30",
+          "exit_time": "2026-12-24T15:25:01+05:30",
+          "entry_price": 2.05,
+          "exit_price": 0.15,
+          "quantity": 20,
+          "pnl": -38.0,
+          "exit_reason": "TIME_EXIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82200.0 PE (short_pe)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T15:14:12+05:30",
+          "exit_time": "2026-12-24T15:25:01+05:30",
+          "entry_price": 36.05,
+          "exit_price": 45.85,
+          "quantity": 20,
+          "pnl": -196.0,
+          "exit_reason": "TIME_EXIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "SENSEX 82100.0 CE (short_ce)",
+          "side": "SELL",
+          "entry_time": "2026-12-24T15:24:36+05:30",
+          "exit_time": "2026-12-24T15:25:01+05:30",
+          "entry_price": 55.05,
+          "exit_price": 56.05,
+          "quantity": 20,
+          "pnl": -20.0,
+          "exit_reason": "TIME_EXIT",
+          "estimated_exit": false
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-24T16:00:01+05:30"
+}

@@ -167,7 +167,58 @@
           "estimated_exit": false
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "status": "ended-early",
+      "closed_trades": 3,
+      "wins": 1,
+      "losses": 2,
+      "flat": 0,
+      "pnl": -7090.0,
+      "positive_pnl": 3250.0,
+      "negative_pnl": 10340.0,
+      "estimated_exits": 1,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "GODFRYPHLP 1640 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-28T09:32:06+05:30",
+          "exit_time": "2026-12-28T09:33:01+05:30",
+          "entry_price": 15.0,
+          "exit_price": 13.6,
+          "quantity": 3300,
+          "pnl": -4620.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "PREMIERENE 720 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-28T10:19:54+05:30",
+          "exit_time": "2026-12-28T10:25:51+05:30",
+          "entry_price": 3.7,
+          "exit_price": 3.95,
+          "quantity": 13000,
+          "pnl": 3250.0,
+          "exit_reason": "DAILY_LOSS_LIMIT",
+          "estimated_exit": true
+        },
+        {
+          "instrument": "PNBHOUSING 1100 CE",
+          "side": "BUY",
+          "entry_time": "2026-12-28T10:24:06+05:30",
+          "exit_time": "2026-12-28T10:25:51+05:30",
+          "entry_price": 6.8,
+          "exit_price": 6.0,
+          "quantity": 7150,
+          "pnl": -5720.0,
+          "exit_reason": "INITIAL_SL",
+          "estimated_exit": false
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-24T16:00:01+05:30"
+  "updated_at": "2026-12-28T16:00:02+05:30"
 }

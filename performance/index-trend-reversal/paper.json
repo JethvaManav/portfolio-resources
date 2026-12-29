@@ -83,7 +83,94 @@
           "estimated_exit": true
         }
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "status": "complete",
+      "closed_trades": 6,
+      "wins": 1,
+      "losses": 5,
+      "flat": 0,
+      "pnl": -5505.5,
+      "positive_pnl": 458.25,
+      "negative_pnl": 5963.75,
+      "estimated_exits": 2,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "NIFTY 29 DEC 25300 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-29T11:50:30+05:30",
+          "exit_time": "2026-12-29T12:09:05+05:30",
+          "entry_price": 31.3,
+          "exit_price": 16.95,
+          "quantity": 65,
+          "pnl": -932.75,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 29 DEC 25200 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-29T12:36:32+05:30",
+          "exit_time": "2026-12-29T13:03:02+05:30",
+          "entry_price": 52.55,
+          "exit_price": 29.4,
+          "quantity": 65,
+          "pnl": -1504.75,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 29 DEC 25200 PUT",
+          "side": "BUY",
+          "entry_time": "2026-12-29T13:01:32+05:30",
+          "exit_time": "2026-12-29T14:02:00+05:30",
+          "entry_price": 33.5,
+          "exit_price": 6.05,
+          "quantity": 65,
+          "pnl": -1784.25,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 29 DEC 25200 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-29T13:10:01+05:30",
+          "exit_time": "2026-12-29T14:23:53+05:30",
+          "entry_price": 35.7,
+          "exit_price": 8.95,
+          "quantity": 65,
+          "pnl": -1738.75,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 29 DEC 25200 PUT",
+          "side": "BUY",
+          "entry_time": "2026-12-29T14:10:27+05:30",
+          "exit_time": "2026-12-29T15:30:00+05:30",
+          "entry_price": 15.2,
+          "exit_price": 22.25,
+          "quantity": 65,
+          "pnl": 458.25,
+          "exit_reason": "EOD EXIT",
+          "estimated_exit": true
+        },
+        {
+          "instrument": "NIFTY 29 DEC 25200 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-29T15:19:40+05:30",
+          "exit_time": "2026-12-29T15:30:00+05:30",
+          "entry_price": 0.2,
+          "exit_price": 0.15,
+          "quantity": 65,
+          "pnl": -3.25,
+          "exit_reason": "EOD EXIT",
+          "estimated_exit": true
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-28T16:00:02+05:30"
+  "updated_at": "2026-12-29T16:00:02+05:30"
 }

@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "strategy_id": "nifty-0dte",
+  "mode": "paper",
+  "currency": "INR",
+  "pnl_basis": "after-estimated-costs",
+  "trade_unit": "closed option positions",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "status": "ended-early",
+      "closed_trades": 10,
+      "wins": 3,
+      "losses": 7,
+      "flat": 0,
+      "pnl": -2057.25,
+      "positive_pnl": 2245.75,
+      "negative_pnl": 4303.0,
+      "estimated_exits": 0,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "NIFTY 25200 PE (short_pe, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T09:16:00+05:30",
+          "exit_time": "2026-12-29T12:11:35+05:30",
+          "entry_price": 14.4,
+          "exit_price": 20.45,
+          "quantity": 65,
+          "pnl": -393.25,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25200 PE (short_pe, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T12:11:39+05:30",
+          "exit_time": "2026-12-29T12:31:09+05:30",
+          "entry_price": 20.05,
+          "exit_price": 39.3,
+          "quantity": 65,
+          "pnl": -1251.25,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25500 CE (short_ce, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T09:16:00+05:30",
+          "exit_time": "2026-12-29T13:40:09+05:30",
+          "entry_price": 13.25,
+          "exit_price": 1.3,
+          "quantity": 65,
+          "pnl": 776.75,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25150 PE (short_pe, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T12:31:13+05:30",
+          "exit_time": "2026-12-29T14:02:01+05:30",
+          "entry_price": 17.7,
+          "exit_price": 1.6,
+          "quantity": 65,
+          "pnl": 1046.5,
+          "exit_reason": "TARGET",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25250 CE (short_ce, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T13:40:13+05:30",
+          "exit_time": "2026-12-29T14:02:01+05:30",
+          "entry_price": 10.6,
+          "exit_price": 27.6,
+          "quantity": 65,
+          "pnl": -1105.0,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25250 PE (short_pe, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T14:02:05+05:30",
+          "exit_time": "2026-12-29T14:10:02+05:30",
+          "entry_price": 21.95,
+          "exit_price": 39.75,
+          "quantity": 65,
+          "pnl": -1157.0,
+          "exit_reason": "SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 24750 PE (hedge_pe, expiry 2026-12-29)",
+          "side": "BUY",
+          "entry_time": "2026-12-29T09:16:00+05:30",
+          "exit_time": "2026-12-29T14:14:51+05:30",
+          "entry_price": 1.05,
+          "exit_price": 0.25,
+          "quantity": 65,
+          "pnl": -52.0,
+          "exit_reason": "OVERALL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25900 CE (hedge_ce, expiry 2026-12-29)",
+          "side": "BUY",
+          "entry_time": "2026-12-29T09:16:00+05:30",
+          "exit_time": "2026-12-29T14:14:51+05:30",
+          "entry_price": 1.0,
+          "exit_price": 0.3,
+          "quantity": 65,
+          "pnl": -45.5,
+          "exit_reason": "OVERALL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25300 CE (short_ce, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T14:02:05+05:30",
+          "exit_time": "2026-12-29T14:14:51+05:30",
+          "entry_price": 8.1,
+          "exit_price": 1.6,
+          "quantity": 65,
+          "pnl": 422.5,
+          "exit_reason": "OVERALL_SL",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 25200 PE (short_pe, expiry 2026-12-29)",
+          "side": "SELL",
+          "entry_time": "2026-12-29T14:10:06+05:30",
+          "exit_time": "2026-12-29T14:14:51+05:30",
+          "entry_price": 13.3,
+          "exit_price": 17.9,
+          "quantity": 65,
+          "pnl": -299.0,
+          "exit_reason": "OVERALL_SL",
+          "estimated_exit": false
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-29T16:00:02+05:30"
+}

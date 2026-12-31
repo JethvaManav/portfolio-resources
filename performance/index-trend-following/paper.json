@@ -124,7 +124,58 @@
           "estimated_exit": false
         }
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "status": "incomplete",
+      "closed_trades": 3,
+      "wins": 0,
+      "losses": 3,
+      "flat": 0,
+      "pnl": -3968.25,
+      "positive_pnl": 0,
+      "negative_pnl": 3968.25,
+      "estimated_exits": 1,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "NIFTY 05 JAN 25150 PUT",
+          "side": "BUY",
+          "entry_time": "2026-12-31T10:07:26+05:30",
+          "exit_time": "2026-12-31T13:01:39+05:30",
+          "entry_price": 134.55,
+          "exit_price": 99.4,
+          "quantity": 65,
+          "pnl": -2284.75,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25200 CALL",
+          "side": "BUY",
+          "entry_time": "2026-12-31T13:26:57+05:30",
+          "exit_time": "2026-12-31T13:33:05+05:30",
+          "entry_price": 165.0,
+          "exit_price": 141.1,
+          "quantity": 65,
+          "pnl": -1553.5,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25200 PUT",
+          "side": "BUY",
+          "entry_time": "2026-12-31T14:15:02+05:30",
+          "exit_time": "2026-12-31T15:00:00+05:30",
+          "entry_price": 122.2,
+          "exit_price": 120.2,
+          "quantity": 65,
+          "pnl": -130.0,
+          "exit_reason": "EOD EXIT",
+          "estimated_exit": true
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-30T16:00:02+05:30"
+  "updated_at": "2026-12-31T16:00:02+05:30"
 }

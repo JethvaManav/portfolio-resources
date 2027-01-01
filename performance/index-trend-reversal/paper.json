@@ -356,7 +356,106 @@
           "estimated_exit": true
         }
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "status": "incomplete",
+      "closed_trades": 7,
+      "wins": 3,
+      "losses": 4,
+      "flat": 0,
+      "pnl": 1836.25,
+      "positive_pnl": 7179.25,
+      "negative_pnl": 5343.0,
+      "estimated_exits": 1,
+      "open_positions": 0,
+      "trades": [
+        {
+          "instrument": "NIFTY 05 JAN 25250 PUT",
+          "side": "BUY",
+          "entry_time": "2027-01-01T10:14:37+05:30",
+          "exit_time": "2027-01-01T10:34:40+05:30",
+          "entry_price": 116.0,
+          "exit_price": 102.0,
+          "quantity": 65,
+          "pnl": -910.0,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25250 PUT",
+          "side": "BUY",
+          "entry_time": "2027-01-01T10:54:35+05:30",
+          "exit_time": "2027-01-01T11:11:00+05:30",
+          "entry_price": 108.7,
+          "exit_price": 91.05,
+          "quantity": 65,
+          "pnl": -1147.25,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25200 CALL",
+          "side": "BUY",
+          "entry_time": "2027-01-01T09:48:02+05:30",
+          "exit_time": "2027-01-01T11:11:41+05:30",
+          "entry_price": 145.0,
+          "exit_price": 187.95,
+          "quantity": 65,
+          "pnl": 2791.75,
+          "exit_reason": "TP HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25300 PUT",
+          "side": "BUY",
+          "entry_time": "2027-01-01T11:30:03+05:30",
+          "exit_time": "2027-01-01T12:20:41+05:30",
+          "entry_price": 121.2,
+          "exit_price": 97.3,
+          "quantity": 65,
+          "pnl": -1553.5,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25300 CALL",
+          "side": "BUY",
+          "entry_time": "2027-01-01T12:06:10+05:30",
+          "exit_time": "2027-01-01T13:47:56+05:30",
+          "entry_price": 123.0,
+          "exit_price": 96.35,
+          "quantity": 65,
+          "pnl": -1732.25,
+          "exit_reason": "SL HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25300 PUT",
+          "side": "BUY",
+          "entry_time": "2027-01-01T12:59:36+05:30",
+          "exit_time": "2027-01-01T13:49:01+05:30",
+          "entry_price": 102.6,
+          "exit_price": 145.55,
+          "quantity": 65,
+          "pnl": 2791.75,
+          "exit_reason": "TP HIT",
+          "estimated_exit": false
+        },
+        {
+          "instrument": "NIFTY 05 JAN 25250 CALL",
+          "side": "BUY",
+          "entry_time": "2027-01-01T14:07:14+05:30",
+          "exit_time": "2027-01-01T15:00:00+05:30",
+          "entry_price": 120.0,
+          "exit_price": 144.55,
+          "quantity": 65,
+          "pnl": 1595.75,
+          "exit_reason": "EOD EXIT",
+          "estimated_exit": true
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-31T16:00:02+05:30"
+  "updated_at": "2027-01-01T16:00:02+05:30"
 }
